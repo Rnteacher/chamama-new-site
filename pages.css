@@ -248,6 +248,19 @@ image-slot.pg-img--wide { height: 320px; }
 .pg-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 8px; }
 .pg-cards--2 { grid-template-columns: repeat(2, 1fr); }
 @media (max-width: 900px) { .pg-cards, .pg-cards--2 { grid-template-columns: 1fr; } }
+
+/* flow chart: steps connected by arrows, left to right in reading order */
+.pg-flow { display: flex; align-items: stretch; gap: 16px; margin-top: 8px; }
+.pg-flow__step { flex: 1; }
+.pg-flow__arrow {
+  flex: 0 0 auto; display: flex; align-items: center; justify-content: center;
+  font-size: 28px; font-weight: 900; color: var(--ch-green-dark);
+}
+.pg-section--dark .pg-flow__arrow { color: var(--ch-green-neon); }
+@media (max-width: 900px) {
+  .pg-flow { flex-direction: column; }
+  .pg-flow__arrow { transform: rotate(-90deg); padding: 4px 0; }
+}
 .pg-card {
   padding: 26px 26px 28px; background: var(--ch-surface);
   border: 1px solid rgba(0,0,0,0.10); box-shadow: 4px 4px 0 var(--ch-ink);
