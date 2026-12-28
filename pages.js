@@ -78,3 +78,24 @@
     });
   });
 })();
+
+/* Hackathon videos: play inside the page instead of leaving to YouTube */
+(function () {
+  var modal = document.querySelector(".hk-modal");
+  if (!modal || typeof modal.showModal !== "function") return;
+  var frame = modal.querySelector(".hk-modal__frame");
+  function close() { modal.close(); }
+  modal.addEventListener("close", function () { frame.innerHTML = ""; });
+  modal.querySelector(".hk-modal__close").addEventListener("click", close);
+  modal.addEventListener("click", function (e) { if (e.target === modal) close(); });
+  document.querySelectorAll(".hk-frame[data-video]").forEach(function (card) {
+    card.addEventListener("click", function (e) {
+      if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+      e.preventDefault();
+      var src = "https://www.youtube-nocookie.com/embed/" + card.dataset.video + "?autoplay=1&rel=0";
+      frame.innerHTML = '<iframe src="' + src + '" title="' + card.getAttribute("aria-label") +
+        '" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';
+      modal.showModal();
+    });
+  });
+})();
