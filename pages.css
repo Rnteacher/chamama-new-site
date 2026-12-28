@@ -231,6 +231,27 @@ body {
 .pg-split--text-first { grid-template-columns: 1.1fr 0.9fr; }
 @media (max-width: 860px) { .pg-split, .pg-split--text-first { grid-template-columns: 1fr; gap: 28px; } }
 
+/* big-number stat callout, used in a .pg-split as the "visual" side */
+.pg-stat {
+  position: relative; overflow: hidden; text-align: center;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px;
+  background: var(--ch-green-dark); color: #F4F0E7;
+  border-radius: 20px; padding: 48px 36px;
+}
+.pg-stat::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: radial-gradient(ellipse 70% 60% at 50% 0%, rgba(124,255,79,0.18), transparent 60%);
+}
+.pg-stat__num {
+  position: relative; margin: 0; line-height: 0.9;
+  font-family: "FbElectron Condensed", sans-serif; font-weight: 900; font-size: clamp(72px, 9vw, 120px);
+  color: var(--ch-green-neon); text-shadow: 0 0 28px rgba(124,255,79,0.45);
+}
+.pg-stat__num span { font-size: 0.5em; vertical-align: top; }
+.pg-stat__label { position: relative; margin: 0; font-size: 19px; font-weight: 700; line-height: 1.5; max-width: 32ch; }
+.pg-stat__label strong { color: var(--ch-green-neon); }
+.pg-stat__fields { position: relative; margin: 10px 0 0; font-size: 14px; color: rgba(244,240,231,0.75); }
+
 /* image slots on pages */
 image-slot.pg-img {
   display: block; width: 100%; height: 380px;
