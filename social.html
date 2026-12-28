@@ -10,26 +10,6 @@
 <link rel="stylesheet" href="pages.css" />
 <link rel="stylesheet" href="site-widgets.css" />
 <link rel="stylesheet" href="blog-shop.css" />
-<style>
-  /* Force a literal left/right split regardless of page RTL:
-     the container flows LTR (column 1 = left, column 2 = right),
-     while each column's own content stays RTL for Hebrew. */
-  .social-columns {
-    display: grid;
-    grid-template-columns: 2fr 3fr;
-    gap: 40px;
-    align-items: start;
-    direction: ltr;
-  }
-  .social-col {
-    direction: rtl;
-  }
-  @media (max-width: 900px) {
-    .social-columns {
-      grid-template-columns: 1fr;
-    }
-  }
-</style>
 </head>
 <body>
 <header class="pg-header">
@@ -77,56 +57,22 @@
     </div>
   </section>
 
-  <section class="hk-section" aria-labelledby="hk-title">
-    <div class="hk-section__bg" dir="ltr" aria-hidden="true">24<span class="hk-section__unit">HOURS</span></div>
-    <div class="pg-wrap hk-section__head">
-      <h2 class="hk-h2" id="hk-title">ימי <span>האקתון</span>.</h2>
-      <p class="hk-lead">24 שעות. אפס שינה, המון אנרגיה. פעמיים בשנה, ביום הכי מטורף לפני החופשה, כל החממה עוצרת הכול ויוצאת להאקתון - חנוכה או פסח. בוחרים בעיה, דילמה או צורך אמיתי מהחיים, וממריאים למרוץ אחד גדול של למידה, חקירה, פיתוח - עד שיוצא פתרון אמיתי.</p>
+  <section class="pg-section">
+    <div class="pg-wrap">
+      <h2 class="pg-h2">יוטיוב <span class="neon">החממה</span></h2>
     </div>
-
-    <div class="hk-marquee" aria-hidden="true"><div class="hk-marquee__track"><span>24 שעות</span><span>✦</span><span>אפס שינה</span><span>✦</span><span>בעיה אמיתית</span><span>✦</span><span>פתרון אמיתי</span><span>✦</span><span>חנוכה ופסח</span><span>✦</span><span>24 שעות</span><span>✦</span><span>אפס שינה</span><span>✦</span><span>בעיה אמיתית</span><span>✦</span><span>פתרון אמיתי</span><span>✦</span><span>חנוכה ופסח</span><span>✦</span></div><div class="hk-marquee__track"><span>24 שעות</span><span>✦</span><span>אפס שינה</span><span>✦</span><span>בעיה אמיתית</span><span>✦</span><span>פתרון אמיתי</span><span>✦</span><span>חנוכה ופסח</span><span>✦</span><span>24 שעות</span><span>✦</span><span>אפס שינה</span><span>✦</span><span>בעיה אמיתית</span><span>✦</span><span>פתרון אמיתי</span><span>✦</span><span>חנוכה ופסח</span><span>✦</span></div></div>
-
     <div class="hk-reel">
-      <div class="hk-reel__strip">
-      <a class="hk-frame" href="https://youtu.be/0s6om3CJyXo?list=PLI3m1SRZZEsQHTaXeSh7j2KVlw_F4Irrm" target="_blank" rel="noopener noreferrer" data-video="0s6om3CJyXo" aria-label="צפו בסרטון: תקדימון לסרט">
-        <span class="hk-frame__shot">
-          <img src="assets/uploads/hackathon-takdimon.webp" alt="" loading="lazy" />
-          <span class="hk-frame__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 4.5v15L19.5 12z" fill="currentColor"/></svg></span>
-          <span class="hk-frame__rec" dir="ltr" aria-hidden="true">● REC</span>
-        </span>
-        <span class="hk-frame__cap">
-          <span class="hk-frame__num" aria-hidden="true">01</span>
-          <span class="hk-frame__title">תקדימון לסרט</span>
-          <span class="hk-frame__tag">האקתון "מצילים את ישראל" · חנוכה 2025</span>
-        </span>
-      </a>
-      <a class="hk-frame" href="https://youtu.be/wxDAdcwrJD0" target="_blank" rel="noopener noreferrer" data-video="wxDAdcwrJD0" aria-label="צפו בסרטון: חיבורי">
-        <span class="hk-frame__shot">
-          <img src="assets/uploads/hackathon-chiburi.webp" alt="" loading="lazy" />
-          <span class="hk-frame__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 4.5v15L19.5 12z" fill="currentColor"/></svg></span>
-          <span class="hk-frame__rec" dir="ltr" aria-hidden="true">● REC</span>
-        </span>
-        <span class="hk-frame__cap">
-          <span class="hk-frame__num" aria-hidden="true">02</span>
-          <span class="hk-frame__title">חיבורי</span>
-          <span class="hk-frame__tag">האקתון "קהילה" · פסח 2024</span>
-        </span>
-      </a>
-      <a class="hk-frame" href="https://youtu.be/hRQBzST6NbY" target="_blank" rel="noopener noreferrer" aria-label="צפו בסרטון: חדשות החממה">
-        <span class="hk-frame__shot">
-          <img src="assets/uploads/hackathon-chadashot.webp" alt="" loading="lazy" />
-          <span class="hk-frame__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 4.5v15L19.5 12z" fill="currentColor"/></svg></span>
-          <span class="hk-frame__rec" dir="ltr" aria-hidden="true">● REC</span>
-        </span>
-        <span class="hk-frame__cap">
-          <span class="hk-frame__num" aria-hidden="true">03</span>
-          <span class="hk-frame__title">חדשות החממה</span>
-          <span class="hk-frame__tag">האקתון "קהילה" · פסח 2024</span>
-        </span>
-      </a>
+      <div class="hk-reel__strip" id="youtube-grid">
+        <div style="grid-column: 1 / -1; text-align: center; padding: 48px 0; color: #F4F0E7;">
+          <p class="pg-p">טוען סרטונים...</p>
+        </div>
       </div>
     </div>
-
+    <div class="pg-wrap">
+      <div class="pg-btn-row" style="margin-top: 32px;">
+        <a class="pg-btn pg-btn--ghost" href="https://www.youtube.com/channel/UCDA8su_95wVvtmIL0r89nTQ" target="_blank" rel="noopener noreferrer">לכל הסרטונים בערוץ</a>
+      </div>
+    </div>
     <dialog class="hk-modal" aria-label="נגן סרטון">
       <button class="hk-modal__close" type="button" aria-label="סגירה">✕</button>
       <div class="hk-modal__frame"></div>
@@ -134,42 +80,24 @@
   </section>
 
   <section class="pg-section">
-    <div class="pg-wrap">
-      <div class="social-columns">
-
-        <div class="social-col social-col--youtube">
-          <h2 class="pg-h2">יוטיוב <span class="neon">החממה</span></h2>
-          <div id="youtube-grid" class="bs-grid" style="grid-template-columns: 1fr;">
-            <div style="text-align: center; padding: 48px 0;">
-              <p class="pg-p">טוען סרטונים...</p>
-            </div>
-          </div>
-          <div class="pg-btn-row" style="margin-top: 32px;">
-            <a class="pg-btn pg-btn--ghost" href="https://www.youtube.com/channel/UCDA8su_95wVvtmIL0r89nTQ" target="_blank" rel="noopener noreferrer">לכל הסרטונים בערוץ</a>
-          </div>
+    <div class="pg-wrap" style="max-width: 720px;">
+      <h2 class="pg-h2">פייסבוק <span class="neon">החממה</span></h2>
+      <div id="fb-root"></div>
+      <script async defer crossorigin="anonymous" src="https://connect.facebook.net/he_IL/sdk.js#xfbml=1&version=v19.0"></script>
+      <div style="margin-top: 24px; width: 100%;">
+        <div class="fb-page"
+             data-href="https://www.facebook.com/chamama2021"
+             data-tabs="timeline"
+             data-width="720"
+             data-height="700"
+             data-small-header="false"
+             data-adapt-container-width="true"
+             data-hide-cover="false"
+             data-show-facepile="true">
+          <blockquote cite="https://www.facebook.com/chamama2021" class="fb-xfbml-parse-ignore">
+            <a href="https://www.facebook.com/chamama2021">תיכון החממה</a>
+          </blockquote>
         </div>
-
-        <div class="social-col social-col--facebook">
-          <h2 class="pg-h2">פייסבוק <span class="neon">החממה</span></h2>
-          <div id="fb-root"></div>
-          <script async defer crossorigin="anonymous" src="https://connect.facebook.net/he_IL/sdk.js#xfbml=1&version=v19.0"></script>
-          <div style="margin-top: 24px; width: 100%;">
-            <div class="fb-page"
-                 data-href="https://www.facebook.com/chamama2021"
-                 data-tabs="timeline"
-                 data-width="720"
-                 data-height="700"
-                 data-small-header="false"
-                 data-adapt-container-width="true"
-                 data-hide-cover="false"
-                 data-show-facepile="true">
-              <blockquote cite="https://www.facebook.com/chamama2021" class="fb-xfbml-parse-ignore">
-                <a href="https://www.facebook.com/chamama2021">תיכון החממה</a>
-              </blockquote>
-            </div>
-          </div>
-        </div>
-
       </div>
     </div>
   </section>
@@ -295,38 +223,50 @@
       .then(videos => {
         if (!Array.isArray(videos) || videos.length === 0) {
           grid.innerHTML = `
-            <div style="grid-column: 1 / -1; text-align: center; padding: 48px 0;">
+            <div style="grid-column: 1 / -1; text-align: center; padding: 48px 0; color: #F4F0E7;">
               <p class="pg-p">אין עדיין סרטונים להצגה.</p>
             </div>
           `;
           return;
         }
 
-        grid.innerHTML = videos.map(video => {
+        grid.innerHTML = videos.map((video, i) => {
           return `
-            <article class="bs-card">
-              <a href="${safeURL(video.url)}" target="_blank" rel="noopener noreferrer" class="bs-card__image-container" style="display: block;">
-                <img src="${safeURL(video.thumbnail)}" alt="${escapeHTML(video.title)}" class="bs-card__img" loading="lazy" />
-              </a>
-              <div class="bs-card__body">
-                <div class="bs-card__meta">
-                  <span class="bs-card__type">YouTube</span>
-                </div>
-                <h3 class="bs-card__title">
-                  <a href="${safeURL(video.url)}" target="_blank" rel="noopener noreferrer">${escapeHTML(video.title)}</a>
-                </h3>
-                <div class="bs-card__footer">
-                  <a href="${safeURL(video.url)}" target="_blank" rel="noopener noreferrer" class="pg-btn pg-btn--ghost" style="padding: 8px 16px; font-size: 14px;">צפו בסרטון</a>
-                </div>
-              </div>
-            </article>
+            <a class="hk-frame" href="${safeURL(video.url)}" target="_blank" rel="noopener noreferrer" data-video="${safeURL(video.id)}" aria-label="צפו בסרטון: ${escapeHTML(video.title)}">
+              <span class="hk-frame__shot">
+                <img src="${safeURL(video.thumbnail)}" alt="" loading="lazy" />
+                <span class="hk-frame__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 4.5v15L19.5 12z" fill="currentColor"/></svg></span>
+                <span class="hk-frame__rec" dir="ltr" aria-hidden="true">● REC</span>
+              </span>
+              <span class="hk-frame__cap">
+                <span class="hk-frame__num" aria-hidden="true">${String(i + 1).padStart(2, "0")}</span>
+                <span class="hk-frame__title">${escapeHTML(video.title)}</span>
+              </span>
+            </a>
           `;
         }).join("");
+
+        // pages.js wires up .hk-frame[data-video] clicks on DOMContentLoaded,
+        // before this async render runs, so these cards need their own wiring.
+        const modal = document.querySelector(".hk-modal");
+        if (modal && typeof modal.showModal === "function") {
+          const modalFrame = modal.querySelector(".hk-modal__frame");
+          grid.querySelectorAll(".hk-frame[data-video]").forEach(function (card) {
+            card.addEventListener("click", function (e) {
+              if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+              e.preventDefault();
+              const src = "https://www.youtube-nocookie.com/embed/" + card.dataset.video + "?autoplay=1&rel=0";
+              modalFrame.innerHTML = '<iframe src="' + src + '" title="' + card.getAttribute("aria-label") +
+                '" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';
+              modal.showModal();
+            });
+          });
+        }
       })
       .catch(error => {
         console.error("Error loading YouTube videos:", error);
         grid.innerHTML = `
-          <div style="grid-column: 1 / -1; text-align: center; padding: 48px 0;">
+          <div style="grid-column: 1 / -1; text-align: center; padding: 48px 0; color: #F4F0E7;">
             <p class="pg-p" style="color: var(--ch-danger)">אירעה שגיאה בטעינת הסרטונים. אנא נסו שוב מאוחר יותר.</p>
           </div>
         `;
