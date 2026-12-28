@@ -1016,8 +1016,8 @@ body[data-palette="neon"] .ch-h1 .neon::after, body[data-palette="neon"] .ch-h2 
 
 /* Footer mini-strip (inside last section) */
 .ch-footer-strip {
-  margin-top: 96px;
-  padding-top: 32px;
+  margin-top: 56px;
+  padding-top: 20px;
   border-top: 1px solid rgba(241,239,232,0.1);
   display: flex; flex-wrap: wrap; gap: 24px;
   font: 500 12px/1.4 "Open Sans", sans-serif;
@@ -1046,7 +1046,7 @@ body[data-palette="neon"] .ch-h1 .neon::after, body[data-palette="neon"] .ch-h2 
   display: flex; align-items: center; justify-content: center; flex-wrap: wrap;
   gap: 48px; width: 100%;
   background: #fff; border-radius: 10px;
-  padding: 18px 24px; margin-top: 18px;
+  padding: 14px 24px; margin-top: 14px;
   box-shadow: 0 2px 10px rgba(0,0,0,0.18);
 }
 .ch-footer-partners img { height: 30px; width: auto; display: block; }
