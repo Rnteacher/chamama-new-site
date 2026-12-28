@@ -234,9 +234,9 @@ body {
 /* big-number stat callout, used in a .pg-split as the "visual" side */
 .pg-stat {
   position: relative; overflow: hidden; text-align: center;
-  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px;
+  display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 10px;
   background: var(--ch-green-dark); color: #F4F0E7;
-  border-radius: 20px; padding: 48px 36px;
+  border-radius: 20px; padding: 44px 36px 28px;
 }
 .pg-stat::before {
   content: ""; position: absolute; inset: 0; pointer-events: none;
@@ -251,6 +251,13 @@ body {
 .pg-stat__label { position: relative; margin: 0; font-size: 19px; font-weight: 700; line-height: 1.5; max-width: 32ch; }
 .pg-stat__label strong { color: var(--ch-green-neon); }
 .pg-stat__fields { position: relative; margin: 10px 0 0; font-size: 14px; color: rgba(244,240,231,0.75); }
+.pg-stat__badge-wrap {
+  position: relative; margin-top: auto; padding-top: 22px; width: 100%;
+  border-top: 1px solid rgba(244,240,231,0.18);
+  display: flex; align-items: center; justify-content: center; gap: 10px;
+}
+.pg-stat__badge-wrap span { font-size: 12px; letter-spacing: 0.02em; color: rgba(244,240,231,0.65); }
+.pg-stat__badge-wrap img { height: 30px; width: auto; display: block; }
 
 /* image slots on pages */
 image-slot.pg-img {
