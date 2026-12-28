@@ -231,12 +231,6 @@ body {
 .pg-split--text-first { grid-template-columns: 1.1fr 0.9fr; }
 @media (max-width: 860px) { .pg-split, .pg-split--text-first { grid-template-columns: 1fr; gap: 28px; } }
 
-/* "מהי החממה" YouTube videos: side by side on desktop, stacked on mobile */
-.about-videos { display: flex; flex-direction: row; gap: 24px; width: 100%; max-width: 900px; margin-right: auto; }
-.about-videos__item { position: relative; flex: 1 1 0; padding-bottom: 56.25%; height: 0; overflow: hidden; }
-.about-videos__item iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
-@media (max-width: 860px) { .about-videos { flex-direction: column; max-width: 420px; } }
-
 /* image slots on pages */
 image-slot.pg-img {
   display: block; width: 100%; height: 380px;
@@ -497,6 +491,13 @@ image-slot.pg-img--wide { height: 320px; }
   transition: filter 300ms, transform 500ms var(--ease-out);
 }
 .hk-frame:hover .hk-frame__shot img { filter: saturate(1.1) contrast(1.1); transform: scale(1.03); transform-origin: left bottom; }
+
+/* real YouTube thumbnails (not hand-cropped 900x400 stills): plain cover crop, no diagonal wedge clip */
+.hk-frame--thumb .hk-frame__shot img {
+  left: 0; width: 100%; clip-path: none; object-fit: cover;
+}
+.hk-frame--thumb:hover .hk-frame__shot img { transform-origin: center; }
+
 .hk-frame__shot::after { /* scanlines */
   content: ""; position: absolute; inset: 0; pointer-events: none;
   background: repeating-linear-gradient(0deg, rgba(0,0,0,0.18) 0 1px, transparent 1px 3px);

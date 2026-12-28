@@ -57,16 +57,36 @@
   </section>
 
   <section class="pg-section">
-    <div class="pg-wrap">
-      <div class="about-videos">
-        <div class="about-videos__item">
-          <iframe src="https://www.youtube-nocookie.com/embed/aXpA7R_whuA" title="תיכון החממה בכאן חדשות" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
-        </div>
-        <div class="about-videos__item">
-          <iframe src="https://www.youtube-nocookie.com/embed/2FUCpJumq1U?list=PLI3m1SRZZEsRJzos5A1P6IDOqV8Vi3za_" title="מהי החממה" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
-        </div>
+    <div class="hk-reel">
+      <div class="hk-reel__strip" style="grid-template-columns: repeat(2, minmax(300px, 1fr));">
+        <a class="hk-frame hk-frame--thumb" href="https://youtu.be/aXpA7R_whuA" target="_blank" rel="noopener noreferrer" data-video="aXpA7R_whuA" aria-label="צפו בסרטון: תיכון החממה בכאן חדשות">
+          <span class="hk-frame__shot">
+            <img src="https://i.ytimg.com/vi/aXpA7R_whuA/hqdefault.jpg" alt="" loading="lazy" />
+            <span class="hk-frame__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 4.5v15L19.5 12z" fill="currentColor"/></svg></span>
+            <span class="hk-frame__rec" dir="ltr" aria-hidden="true">● REC</span>
+          </span>
+          <span class="hk-frame__cap">
+            <span class="hk-frame__num" aria-hidden="true">01</span>
+            <span class="hk-frame__title">תיכון החממה בכאן חדשות</span>
+          </span>
+        </a>
+        <a class="hk-frame hk-frame--thumb" href="https://youtu.be/2FUCpJumq1U?list=PLI3m1SRZZEsRJzos5A1P6IDOqV8Vi3za_" target="_blank" rel="noopener noreferrer" data-video="2FUCpJumq1U" aria-label="צפו בסרטון: מהי החממה">
+          <span class="hk-frame__shot">
+            <img src="https://i.ytimg.com/vi/2FUCpJumq1U/hqdefault.jpg" alt="" loading="lazy" />
+            <span class="hk-frame__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 4.5v15L19.5 12z" fill="currentColor"/></svg></span>
+            <span class="hk-frame__rec" dir="ltr" aria-hidden="true">● REC</span>
+          </span>
+          <span class="hk-frame__cap">
+            <span class="hk-frame__num" aria-hidden="true">02</span>
+            <span class="hk-frame__title">מהי החממה</span>
+          </span>
+        </a>
       </div>
     </div>
+    <dialog class="hk-modal" aria-label="נגן סרטון">
+      <button class="hk-modal__close" type="button" aria-label="סגירה">✕</button>
+      <div class="hk-modal__frame"></div>
+    </dialog>
   </section>
 
   <section class="pg-section">
