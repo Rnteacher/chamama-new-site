@@ -1,0 +1,117 @@
+/* ──────────────────────────────────────────────────────────
+   Chamama - site-wide floating widgets
+   1) Prominent WhatsApp button (bottom-left, all pages)
+   2) Accessibility toolbar (bottom-right, all pages)
+   Self-contained: does not depend on page-specific CSS variables,
+   so it looks the same on pages.css pages and on the styles.css
+   (React) home page.
+   ────────────────────────────────────────────────────────── */
+
+/* ── WhatsApp floating button ── */
+.cw-whatsapp {
+  position: fixed; bottom: 90px; left: 20px; z-index: 9999;
+  width: 56px; height: 56px; border-radius: 50%;
+  background: #25D366;
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.28);
+  transition: transform 150ms ease, box-shadow 150ms ease;
+}
+.cw-whatsapp:hover, .cw-whatsapp:focus-visible {
+  transform: scale(1.08);
+  box-shadow: 0 6px 22px rgba(0,0,0,0.34);
+}
+.cw-whatsapp svg { width: 28px; height: 28px; fill: #fff; }
+
+@media (max-width: 600px) {
+  .cw-whatsapp { width: 50px; height: 50px; bottom: 76px; left: 14px; }
+  .cw-whatsapp svg { width: 25px; height: 25px; }
+}
+
+/* ── Accessibility toggle button ── */
+.cw-a11y-btn {
+  position: fixed; bottom: 90px; right: 20px; z-index: 9999;
+  width: 48px; height: 48px; border-radius: 50%;
+  background: #244C42; border: none; cursor: pointer; padding: 0;
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.25);
+  transition: transform 150ms ease;
+}
+.cw-a11y-btn:hover, .cw-a11y-btn:focus-visible { transform: scale(1.08); }
+.cw-a11y-btn svg { width: 26px; height: 26px; }
+
+@media (max-width: 600px) {
+  .cw-a11y-btn { width: 44px; height: 44px; bottom: 76px; right: 14px; }
+}
+
+/* ── Accessibility panel ── */
+.cw-a11y-panel {
+  position: fixed; bottom: 148px; right: 20px; z-index: 9999;
+  width: 300px; max-width: calc(100vw - 32px);
+  max-height: calc(100vh - 180px); overflow-y: auto;
+  background: #fff; color: #171717;
+  border-radius: 14px;
+  box-shadow: 0 12px 40px rgba(0,0,0,0.32);
+  padding: 18px;
+  font-family: Arial, Helvetica, sans-serif;
+  direction: rtl;
+}
+.cw-a11y-panel[hidden] { display: none; }
+.cw-a11y-panel h2 { font-size: 16px; margin: 0 0 12px; color: #244C42; }
+.cw-a11y-panel__close {
+  position: absolute; top: 10px; left: 10px;
+  width: 28px; height: 28px; border: none; background: transparent;
+  font-size: 20px; line-height: 1; cursor: pointer; color: #666;
+}
+.cw-a11y-row {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 10px; padding: 9px 0; border-bottom: 1px solid #eee;
+}
+.cw-a11y-row:last-of-type { border-bottom: none; }
+.cw-a11y-row > span { font-size: 14px; }
+.cw-a11y-row button {
+  border: 1px solid #244C42; background: #fff; color: #244C42;
+  border-radius: 8px; padding: 6px 10px; font-size: 13px; cursor: pointer;
+}
+.cw-a11y-row button[aria-pressed="true"] { background: #244C42; color: #fff; }
+.cw-a11y-fontrow button { width: 34px; margin-inline-start: 4px; }
+.cw-a11y-reset {
+  width: 100%; margin-top: 12px; padding: 9px; border-radius: 8px;
+  border: none; background: #f2efe8; color: #171717; font-size: 13px; cursor: pointer;
+}
+.cw-a11y-contact { margin: 12px 0 0; font-size: 12px; color: #5c5c5c; line-height: 1.6; }
+.cw-a11y-contact a { color: #244C42; }
+
+/* ── Effects applied to <html> when a toggle is on ── */
+html.cw-a11y-grayscale { filter: grayscale(1); }
+
+html.cw-a11y-contrast,
+html.cw-a11y-contrast body { background: #000 !important; }
+html.cw-a11y-contrast * { background-color: #000 !important; color: #fff !important; border-color: #555 !important; }
+html.cw-a11y-contrast a, html.cw-a11y-contrast a * { color: #ffe600 !important; text-decoration: underline !important; }
+html.cw-a11y-contrast .cw-whatsapp { background-color: #128C4A !important; }
+html.cw-a11y-contrast .cw-a11y-btn { background-color: #000 !important; border: 2px solid #fff !important; }
+html.cw-a11y-contrast .cw-a11y-row button[aria-pressed="true"] { background-color: #ffe600 !important; color: #000 !important; }
+/* icons drawn with background-color (hamburger bars, decorative dots/lines)
+   need to stay visible instead of turning background-on-background */
+html.cw-a11y-contrast .pg-burger span.bar,
+html.cw-a11y-contrast .pg-eyebrow::before { background-color: #fff !important; }
+
+html.cw-a11y-underline a { text-decoration: underline !important; }
+
+html.cw-a11y-readable,
+html.cw-a11y-readable body,
+html.cw-a11y-readable * {
+  font-family: Arial, Helvetica, sans-serif !important;
+  line-height: 1.7 !important;
+}
+
+html.cw-a11y-stop-anim *,
+html.cw-a11y-stop-anim *::before,
+html.cw-a11y-stop-anim *::after {
+  animation: none !important;
+  transition: none !important;
+}
+
+@media print {
+  .cw-whatsapp, .cw-a11y-btn, .cw-a11y-panel { display: none !important; }
+}

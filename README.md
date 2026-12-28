@@ -16,28 +16,25 @@
 
 ## טפסים - Netlify Forms
 
-האתר משתמש ב-**Netlify Forms** לאיסוף פניות ונרשמים. ארבעה טפסים פעילים:
+האתר משתמש ב-**Netlify Forms** לאיסוף פניות ונרשמים. שלושה טפסים פעילים:
 
 | שם טופס | קובץ | שדות |
 |---------|------|------|
 | `open-day` | `index.html` (React) | parent, student, phone, location, grade, email |
 | `contact` | `join.html` (HTML) | parent, student, phone, location, grade, email, message |
 | `product-order` | `shop.html` (HTML) | product_id, product_title, name, phone, email, message |
-| `newsletter-signup` | `blog.html` | name, email, consent, source |
 
-*הערה:* ההרשמה לניוזלטר ממוקמת אך ורק בדף הבלוג (`blog.html`). דף התצוגה המקדימה (`newsletter-preview.html`) משמש ככלי ניהול פנימי לצוות בלבד ואינו מאפשר הרשמה. שליחת המיילים בפועל מתבצעת ידנית על ידי העתקת ה-HTML המעוצב והדבקתו בתוכנת המייל (כמו Gmail או Outlook). בעתיד ניתן יהיה לחבר שירות דיוור אוטומטי כגון Brevo או Mailchimp.
+*הערה:* דף הבלוג (`blog.html`) הוסר מהאתר, ואיתו הוסרה גם הרשמת newsletter-signup שהייתה ממוקמת בו. ניוזלטרים עדיין נוצרים ונשלחים דרך `newsletter-preview.html` (כלי ניהול פנימי לצוות), אך אין כרגע עמוד הרשמה פומבי לרשימת התפוצה. שליחת המיילים בפועל מתבצעת ידנית על ידי העתקת ה-HTML המעוצב והדבקתו בתוכנת המייל (כמו Gmail או Outlook).
 
 ### בדיקות לאחר פריסה
-- [ ] כנסו ל-Netlify Dashboard → **Forms** - ודאו שמופיעים ארבעה טפסים: `open-day`, `contact`, `product-order`, ו-`newsletter-signup`
+- [ ] כנסו ל-Netlify Dashboard → **Forms** - ודאו שמופיעים שלושה טפסים: `open-day`, `contact`, ו-`product-order`
 - [ ] מלאו ושלחו כל טופס - ודאו שההגשה מופיעה ב-Dashboard
 - [ ] בדקו שנשלחת הודעת אישור לאימייל (אם הגדרתם email notifications)
 - [ ] ודאו שהודעת ההצלחה בעברית מוצגת לאחר שליחה
 - [ ] ודאו שמוצרים שנמכרו (sold) בחנות לא מאפשרים הזמנה
-- [ ] ודאו שדף הפוסט הבודד (`blog-post.html?slug=...`) עובד תקין
 - [ ] ודאו שדף הכנת הניוזלטר (`newsletter-preview.html`) מציג רק פוסטים שסומנו לכך, תחת הסינונים שבחרתם (הדף אינו מאונדקס במנועי חיפוש)
 - [ ] ודאו שטופס ההזמנה של החנות פועל ומציג הודעת הצלחה בעברית לאחר הגשה במודל
 - [ ] בדקו את העתקת הניוזלטר והדבקתו בתוכנת הדואר האלקטרוני (HTML מעוצב)
-- [ ] ודאו שטופס ההרשמה לניוזלטר בבלוג שולח ומציג הודעת הצלחה
 
 ---
 
@@ -51,8 +48,6 @@ projects.html       - פרויקטים
 parents.html        - להורים
 team.html           - צוות
 join.html           - הצטרפות + טופס התעניינות
-blog.html           - בלוג וחדשות (רשימת פוסטים)
-blog-post.html      - תצוגת פוסט בודד (לפי slug)
 newsletter-preview.html - כלי להכנת ניוזלטר והעתקה למייל
 shop.html           - קטלוג מוצרים פתוח להזמנות
 social.html         - דשבורד: הסרטונים הרשמיים מיוטיוב לצד פוסטים מפייסבוק, ואינסטגרם
@@ -66,7 +61,7 @@ image-slot.js       - רכיב תמונות עם placeholder
 styles.css          - עיצוב דף הבית
 tokens.css          - ערכי צבע ועיצוב
 pages.css           - עיצוב הדפים הסטטיים
-blog-shop.css       - עיצוב ייעודי לבלוג ולחנות
+blog-shop.css       - עיצוב ייעודי לכרטיסי תוכן, לחנות ולניוזלטר
 pages.js            - JavaScript בסיסי לדפים הסטטיים
 
 data/               - קבצי נתונים מקומיים (posts.json, products.json)

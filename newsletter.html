@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;700;800;900&family=Heebo:wght@300;400;500;700;900&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="pages.css" />
+<link rel="stylesheet" href="site-widgets.css" />
 <link rel="stylesheet" href="blog-shop.css" />
 <style>
   /* ──────────────────────────────────────────────────────────
@@ -723,7 +724,7 @@
 
   <!-- Slim back link (screen only) -->
   <div class="nl-topbar no-print">
-    <a href="blog.html" class="nl-back-link">→ חזרה לבלוג וחדשות</a>
+    <a href="index.html" class="nl-back-link">→ חזרה לדף הבית</a>
   </div>
 
   <!-- Loading / error state -->
@@ -772,6 +773,7 @@
   </article>
 
 <script src="pages.js"></script>
+<script src="site-widgets.js"></script>
 <script>
   document.addEventListener("DOMContentLoaded", function () {
     const statusContainer = document.getElementById("nl-status");
@@ -911,7 +913,6 @@
         title: escapeHTML(post.title),
         excerpt: escapeHTML(post.excerpt),
         dateStr: formatDate(post.date),
-        url: `blog-post.html?slug=${safeURL(post.slug)}`,
         typeHe: typeHe,
         img: post.image ? safeURL(post.image) : ''
       };
@@ -940,7 +941,6 @@
               <div class="nl-art__meta"><span>${d.typeHe}</span>${d.dateStr ? `<span>·</span><time>${d.dateStr}</time>` : ''}</div>
               <h2 class="nl-art__title">${d.title}</h2>
               <p class="nl-art__excerpt">${d.excerpt}</p>
-              <a href="${d.url}" class="nl-art__link" target="_blank" rel="noopener">קראו את הכתבה המלאה ←</a>
             </div>
           </article>`;
       }).join('<hr class="nl-art__rule" />');
@@ -957,7 +957,6 @@
             <h2 class="nl-hero__title">${h.title}</h2>
             <div class="nl-hero__meta">${meta(h)}</div>
             <p class="nl-hero__excerpt">${h.excerpt}</p>
-            <a href="${h.url}" class="nl-hero__link" target="_blank" rel="noopener">לכתבה המלאה ←</a>
           </div>
         </article>`;
 
@@ -973,7 +972,6 @@
                 <div class="nl-mag-card__meta">${meta(d)}</div>
                 <h3 class="nl-mag-card__title">${d.title}</h3>
                 <p class="nl-mag-card__excerpt">${d.excerpt}</p>
-                <a href="${d.url}" class="nl-mag-card__link" target="_blank" rel="noopener">קראו עוד ←</a>
               </div>
             </article>`;
         }).join('')}</div>`;
@@ -997,7 +995,6 @@
               ${d.dateStr ? `<div class="nl-zine__date">${d.dateStr}</div>` : ''}
               <h2 class="nl-zine__title">${d.title}</h2>
               <p class="nl-zine__excerpt">${d.excerpt}</p>
-              <a href="${d.url}" class="nl-zine__link" target="_blank" rel="noopener">קראו עוד ←</a>
             </div>
           </article>`;
       }).join('');
@@ -1014,7 +1011,6 @@
               <div class="nl-digest__meta">${meta(d)}</div>
               <h2 class="nl-digest__title">${d.title}</h2>
               <p class="nl-digest__excerpt">${d.excerpt}</p>
-              <a href="${d.url}" class="nl-digest__link" target="_blank" rel="noopener">קישור לכתבה באתר ←</a>
             </div>
           </article>`;
       }).join('');
