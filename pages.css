@@ -406,8 +406,14 @@ image-slot.pg-img--wide { height: 320px; }
   border-color: var(--ch-green-neon); transform: translateY(-2px);
 }
 .pg-footer__social-link svg { width: 16px; height: 16px; display: block; fill: currentColor; }
-/* white bar behind the three partner logos only */
-.pg-footer__partners { display: flex; align-items: center; gap: 14px; background: #fff; border-radius: 10px; padding: 10px 16px; }
+/* white bar behind the three partner logos only - full width, centered */
+.pg-footer__partners {
+  display: flex; align-items: center; justify-content: center; flex-wrap: wrap;
+  gap: 48px; width: 100%;
+  background: #fff; border-radius: 10px;
+  padding: 18px 24px; margin-top: 18px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.12);
+}
 .pg-footer__partners img { height: 30px; width: auto; display: block; }
-@media (max-width: 620px) { .pg-footer__partners img { height: 26px; } }
+@media (max-width: 620px) { .pg-footer__partners { gap: 28px; } .pg-footer__partners img { height: 26px; } }
 
