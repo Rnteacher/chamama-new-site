@@ -93,6 +93,7 @@ body {
 }
 .ch-header__burger { display: none; }
 .ch-header__mobile-cta { display: none; }
+.ch-header__mobile-float-cta { display: none; }
 .ch-header__nav {
   display: flex; gap: 4px; justify-self: center;
   background: rgba(14,31,26,0.4);
@@ -215,6 +216,18 @@ body {
   .ch-header__mobile-cta:hover {
     background: #f1efe8; color: var(--ch-ink);
   }
+  body { padding-bottom: 60px; }
+  .ch-header__mobile-float-cta {
+    display: flex; align-items: center; justify-content: center;
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 65;
+    width: 100%; padding: 15px 20px; text-align: center;
+    background: var(--ch-green-neon); color: var(--ch-ink);
+    border: 0; cursor: pointer;
+    font-family: "FbElectron Condensed", "Open Sans", sans-serif;
+    font-size: 16px; font-weight: 900; letter-spacing: 0.01em;
+    box-shadow: 0 -4px 16px rgba(0,0,0,0.22);
+  }
+  .ch-header__mobile-float-cta:active { background: #f1efe8; }
 }
 @keyframes ch-menu-anim {
   from { opacity: 0; transform: translateY(-8px); }

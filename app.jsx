@@ -101,6 +101,9 @@ function Header({ onJumpTo, progressRef }) {
           {SITE.ctaText}
         </button>
       </header>
+      <button className="ch-header__mobile-float-cta" onClick={handleCtaClick}>
+        {SITE.ctaText}
+      </button>
     </>
   );
 }
