@@ -76,6 +76,7 @@ body {
 .pg-nav a:hover::after, .pg-nav a[aria-current="page"]::after { transform: scaleX(1); }
 .pg-nav a[aria-current="page"] { color: var(--ch-green-neon); }
 .pg-nav .pg-nav__mobile-cta { display: none; }
+.pg-mobile-float-cta { display: none; }
 .pg-cta {
   font: 700 12px/1 "Open Sans", sans-serif; letter-spacing: 0.06em;
   padding: 12px 18px; background: var(--ch-green-neon); color: var(--ch-ink);
@@ -165,6 +166,18 @@ body {
   .pg-nav .pg-nav__mobile-cta:hover {
     background: #F4F0E7; color: var(--ch-ink);
   }
+  body { padding-bottom: 60px; }
+  .pg-mobile-float-cta {
+    display: flex; align-items: center; justify-content: center;
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 65;
+    padding: 15px 20px; text-align: center;
+    background: var(--ch-green-neon); color: var(--ch-ink);
+    text-decoration: none;
+    font-family: "FbElectron Condensed", "Open Sans", sans-serif;
+    font-size: 16px; font-weight: 900; letter-spacing: 0.01em;
+    box-shadow: 0 -4px 16px rgba(0,0,0,0.22);
+  }
+  .pg-mobile-float-cta:active { background: #F4F0E7; }
 }
 @keyframes pg-menu-anim {
   from { opacity: 0; transform: translateY(-8px); }
